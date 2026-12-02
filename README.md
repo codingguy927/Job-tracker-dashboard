@@ -1,32 +1,33 @@
 # Job Tracker Dashboard
 
-A full-stack job tracking dashboard built with **React**, **Next.js**, **Tailwind CSS**, and **Prisma**.
+A full-stack job application tracking dashboard built with **React**, **Next.js (App Router)**, **Tailwind CSS**, and **Prisma**.
+
+**Live Demo:** [job-tracker-dashboard-one.vercel.app](https://job-tracker-dashboard-one.vercel.app)
 
 ## 🔍 Features
-- Add, edit, and delete job entries (CRUD)
-- Filter jobs by status (applied, interviewing, etc.)
-- Sort by date or status
-- LocalStorage support for persistence
-- Dark mode toggle
-- Animated UI with modern design
+- Create, view, and delete job entries via REST API routes backed by Prisma
+- Filter applications by status (Applied, Interviewing, etc.) and sort by date or status
+- Client-side state and `localStorage` support
+- Responsive table layout with formatted application dates and dark mode toggle
 
 ## 🛠️ Tech Stack
-- Frontend: React, Next.js, Tailwind CSS
-- Backend: Prisma, Next.js API routes
-- Styling: Tailwind CSS, PostCSS
-- State Management: useState, useEffect, localStorage
-
-## 📸 Preview
-*Include a screenshot or GIF of the UI here — use [loom.com](https://www.loom.com/) or take a simple screen recording + upload a .gif.*
+- **Frontend:** React, Next.js (App Router), Tailwind CSS
+- **Backend:** Next.js API Routes (Node runtime), Prisma ORM
+- **State & Persistence:** React Hooks (`useState`, `useEffect`), `localStorage`, Prisma
 
 ## 🚀 Getting Started
 
 ```bash
-# Clone the repo
-git clone https://github.com/codingguy927/job-tracker-dashboard.git
+# Clone the repository
+git clone https://github.com/codingguy927/Job-tracker-dashboard.git
+cd Job-tracker-dashboard
 
-# Install dependencies
+# Install dependencies (also runs prisma generate)
 npm install
 
-# Start the dev server
+# Configure your database connection in .env
+# DATABASE_URL="file:./dev.db" (or your PostgreSQL/SQLite connection string)
+npx prisma db push
+
+# Start the development server
 npm run dev
